@@ -24,7 +24,7 @@ rusqlite = { version = "=0.43.0", default-features = false, features = [
 tree-sitter-typescript = "0.23.2"
 syn = { version = "2.0", features = ["full", "visit"] }
 toml = "=1.2.1"
-redb = "=4.6.0"
+redb = "=5.0.1"
 fjall = "=3.1.13"
 rustix = { version = "1.1.6", features = ["fs"] }
 pulldown-cmark = { version = "0.13.6", default-features = false }
