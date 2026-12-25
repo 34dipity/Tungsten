@@ -1,7 +1,7 @@
 # Security policy
 
 Tungsten has no public release.
-Report vulnerabilities affecting the current default branch through [private vulnerability reporting](https://github.com/P4suta/Tungsten/security/advisories/new).
+Report vulnerabilities affecting the current default branch through [private vulnerability reporting](https://github.com/34dipity/Tungsten/security/advisories/new).
 Include the affected revision, reproduction steps, observed impact, and relevant deployment conditions.
 Keep credentials and personal notes out of reports.
 

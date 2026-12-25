@@ -13,8 +13,8 @@
     <p>Organize notes in Workspaces, follow links, attach original files, and recover saved versions or deleted notes.</p>
   </description>
   <launchable type="desktop-id">io.github.p4suta.tungsten.desktop</launchable>
-  <url type="homepage">https://github.com/P4suta/Tungsten</url>
-  <url type="bugtracker">https://github.com/P4suta/Tungsten/issues</url>
+  <url type="homepage">https://github.com/34dipity/Tungsten</url>
+  <url type="bugtracker">https://github.com/34dipity/Tungsten/issues</url>
   <content_rating type="oars-1.1"/>
   <releases>
     <release version="0.1.0" date="2026-11-12"/>
